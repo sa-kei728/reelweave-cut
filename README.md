@@ -7,18 +7,18 @@ Cuts. From the signals and the structure, it chooses the ranges to keep in the v
 > This is a rough draft of the requirements. There is no code yet. The overall structure is in [reelweave](https://github.com/sa-kei728/reelweave).
 
 - **How it is built:** our own
-- **Use on its own:** to make a short version of a recording without its empty parts, and finish it in another editor.
+- **Use on its own:** to choose the ranges to keep in a recording, without its empty parts, before you finish it in another editor.
 
 ## Data passed on
 
-- **Takes:** signals, the structure (optional), the length to aim for, and ranges that must not be cut
-- **Gives:** the proposed cuts (start and end in the original video, the reason, and a score)
+- **Takes:** signals (the most important; it runs without the others), the list of footage, the structure, instructions for cuts (ranges that must not be cut, ranges that may be skipped, and the reasons), and the length to aim for
+- **Gives:** the proposed cuts (start and end in the original video, the reason, and a score), in the order of the finished video
 
 ## Required (rough draft)
 
 1. Offer three choices: keep everything, skip the empty parts, or keep only the highlights.
 2. Give the reason for each range that is kept.
-3. Respect the ranges that must not be cut.
+3. Respect the ranges that must not be cut, given in the instructions for cuts.
 
 ## Not in scope
 
