@@ -16,9 +16,13 @@ Cuts. From the signals and the structure, it chooses the ranges to keep in the v
 
 ## Required (rough draft)
 
-1. Offer three choices: keep everything, skip the empty parts, or keep only the highlights.
-2. Give the reason for each range that is kept.
-3. Respect the ranges that must not be cut, given in the instructions for cuts.
+1. When there is a structure, put the ranges in the order of its scenes. This may differ from the order in the original video.
+2. When there is no structure, offer three choices: keep everything, skip the empty parts, or keep only the highlights.
+3. When there is a length to aim for, bring the total close to it.
+4. When there is a length to aim for, report the total length and the difference.
+5. Give the reason for each range that is kept.
+6. Never cut inside a range that the instructions for cuts say must not be cut. Use all of it or none of it. This comes first when it conflicts with another requirement.
+7. Skip the ranges that the instructions for cuts say may be skipped before any others.
 
 ## Not in scope
 
@@ -30,7 +34,18 @@ Cuts. From the signals and the structure, it chooses the ranges to keep in the v
 | To decide | How to decide it |
 |---|---|
 | What counts as a highlight | The plan of each subject, and taking good examples apart |
-| The right length | The research "Know-how of videos that people like" |
+| The right length | A sample made by hand. The length in the plan of each subject is still a guess |
+
+## To check with a sample made by hand
+
+These are all still guesses, so they are not requirements.
+
+- Is the scene shown first at the opening used again later? If so, a requirement to choose the same range twice is needed.
+- Does the opening scene give away the result? What was looked at to avoid that?
+- How many seconds after the result does the video end?
+- Where the sound is cut in the middle, is the join noticeable? Must the cut follow something such as the beat?
+- Did it fit the length in the plan? What was left out? How many seconds of difference are acceptable?
+- Can the ranges chosen by hand be chosen from the signals alone? Which signals are missing?
 
 ## Rules to keep
 
